@@ -1,5 +1,7 @@
 # Which flights deserve an early warning?
 
+[Open the interactive Tableau dashboard](https://public.tableau.com/views/USFlightDelaysandCancellations2015_17974442560360/FlightReliability)
+
 ## 1. What problem does this solve?
 
 This project helps a trip planner decide which flights to check before departure for a possible arrival delay of at least 15 minutes.
